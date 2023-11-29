@@ -11,7 +11,7 @@
   "dependencies": {
     "bunyan": "^2.0.2",
     "config": "^1.26.2",
-    "toml": "^2.3.3",
+    "toml": "^2.3.6",
     "uws": "^9.14.0"
   },
   "devDependencies": {
